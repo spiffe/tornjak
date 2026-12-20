@@ -28,6 +28,8 @@
 
 -   [Tornjak Plan](/docs/newEntry-json-format.md)
 
+-   [Testing Tornjak Contributions](/docs/testing.md)
+
 -   [Tornjak Server Configuration Reference](/docs/config-tornjak-server.md)
     - [Command line options](/docs/config-tornjak-server.md#command-line-options)
     - [The Tornjak Config](/docs/config-tornjak-server.md#the-tornjak-config)

@@ -52,7 +52,7 @@ We welcome all development attempts and contributions from the community. The ea
 1. Fork the tornjak repo
 2. Ensure your branch is based on the latest commit in `main`
 3. Commit changes to your fork. Make sure your commit messages contain a `Signed-off-by: <your-email-address>` line (see `git-commit --signoff`) to certify the [DCO](/DCO)
-4. Test your PR locally and ensure all tests in Github actions pass
+4. Test your PR locally and ensure all tests in Github actions pass. See [Testing Tornjak Contributions](./docs/testing.md) for how to test changes and container images
 5. Open a [pull request](https://help.github.com/articles/creating-a-pull-request-from-a-fork/)
   against the upstream `main` branch
 
