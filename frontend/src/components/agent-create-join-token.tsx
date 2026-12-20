@@ -5,7 +5,6 @@ import GetApiServerUri from './helpers';
 import IsManager from './is_manager';
 import { serverSelectedFunc } from 'redux/actions';
 import { RootState } from 'redux/reducers';
-import { ToastContainer } from "react-toastify"
 import { showResponseToast, showToast } from './error-api';
 import apiEndpoints from './apiConfig';
 
@@ -200,11 +199,6 @@ class CreateJoinToken extends Component<CreateJoinTokenProp, CreateJoinTokenStat
             <input type="submit" value="Create Join Token" className="btn btn-primary" />
           </div>
         </form>
-        <ToastContainer
-          className="carbon-toast"
-          containerId="notifications"
-          draggable={false}
-        />
       </div>
     )
   }

@@ -10,7 +10,6 @@ import {
   TextInput,
   Link
 } from 'carbon-components-react';
-import { ToastContainer } from 'react-toastify';
 import GetApiServerUri from './helpers';
 import './style.css';
 import {
@@ -470,11 +469,6 @@ class FederationCreate extends Component<FederationCreateProps, FederationCreate
           </AccordionItem>
         </Accordion>
 
-        <ToastContainer
-          className="carbon-toast"
-          containerId="notifications"
-          draggable={false}
-        />
       </div>
     );
   }
