@@ -78,8 +78,8 @@ class EntryExpiryFeatures extends Component<EntryExpiryProp, EntryExpiryState> {
     })
   }
 
-  onChangeExpiresAtSeconds(e: any) {
-    var seconds = Number(e.imaginaryTarget.value)
+  onChangeExpiresAtSeconds(e: any, state: { value: string | number }) {
+    var seconds = Number(state.value)
     this.expiryTimeUpdate(seconds)
   }
 
