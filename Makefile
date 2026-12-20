@@ -118,7 +118,7 @@ image-tornjak-backend: ## Build image for bin/tornjak-backend
 		--build-arg github_sha=$(GITHUB_SHA) -t $(CONTAINER_BACKEND_TAG):$(IMAGE_TAG_PREFIX)$(VERSION) .
 
 .PHONY: image-tornjak-manager
-image-tornjak-manager: bin/tornjak-manager ## Build image for bin/tornjak-manager 
+image-tornjak-manager: ## Build image for bin/tornjak-manager 
 	docker build --no-cache -f Dockerfile.tornjak-manager --build-arg version=$(VERSION) \
 		--build-arg github_sha=$(GITHUB_SHA) -t $(CONTAINER_MANAGER_TAG):$(IMAGE_TAG_PREFIX)$(VERSION) .
 
