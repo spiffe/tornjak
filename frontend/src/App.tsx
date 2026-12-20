@@ -21,6 +21,7 @@ import DashboardDetailsRender from 'components/dashboard/dashboard-details-rende
 import RenderOnAdminRole from 'components/RenderOnAdminRole'
 import './App.css';
 import 'react-toastify/dist/ReactToastify.css';
+import { ToastContainer } from 'react-toastify';
 
 function App() {
     return (
@@ -61,6 +62,10 @@ function App() {
                         </div>
                     </div>
                 </Router>
+                <ToastContainer
+                    className="carbon-toast"
+                    draggable={false}
+                />
             </Provider>
         </div>
     )

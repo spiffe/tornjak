@@ -45,7 +45,6 @@ import {
 import { RootState } from 'redux/reducers';
 import EntryExpiryFeatures from './entry-expiry-features';
 import CreateEntryJson from './entry-create-json';
-import { ToastContainer } from "react-toastify"
 import { showResponseToast, showToast } from './error-api';
 import apiEndpoints from './apiConfig';
 // import PropTypes from "prop-types"; // needed for testing will be removed on last pr
@@ -941,11 +940,6 @@ class CreateEntry extends Component<CreateEntryProp, CreateEntryState> {
             </form>
           </AccordionItem>
         </Accordion>
-        <ToastContainer
-          className="carbon-toast"
-          containerId="notifications"
-          draggable={false}
-        />
       </div>
     )
   }

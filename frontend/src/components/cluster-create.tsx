@@ -6,7 +6,6 @@ import GetApiServerUri from './helpers';
 import IsManager from './is_manager';
 import TornjakApi from './tornjak-api-helpers';
 import { clusterType } from '../data/data';
-import { ToastContainer } from 'react-toastify';
 import './style.css';
 import {
   clusterTypeInfoFunc,
@@ -401,11 +400,6 @@ class ClusterCreate extends Component<ClusterCreateProp, ClusterCreateState> {
             </div>
           </form>
         </div>
-        <ToastContainer
-          className="carbon-toast"
-          containerId="notifications"
-          draggable={false}
-        />
       </div>
     )
   }

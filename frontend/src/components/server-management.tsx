@@ -9,7 +9,6 @@ import {
 import { showResponseToast } from './error-api';
 import { ServersList } from './types'
 import { RootState } from 'redux/reducers';
-import { ToastContainer } from 'react-toastify';
 import {
   TextInput,
   Accordion,
@@ -362,11 +361,6 @@ class ServerManagement extends Component<ServerManagementProp, ServerManagementS
             <Table data={this.serverList()} id="table-1" />
           </AccordionItem>
         </Accordion>
-        <ToastContainer
-          className="carbon-toast"
-          containerId="notifications"
-          draggable={false}
-        />
       </div>
     )
   }

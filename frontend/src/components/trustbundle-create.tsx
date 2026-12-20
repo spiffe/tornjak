@@ -1,7 +1,6 @@
 import { Component } from 'react';
 import axios from 'axios';
 import { InlineNotification, TextArea, Button, TextInput } from 'carbon-components-react';
-import { ToastContainer } from 'react-toastify';
 import GetApiServerUri from './helpers';
 import TornjakApi from './tornjak-api-helpers';
 import { connect } from 'react-redux';
@@ -168,11 +167,6 @@ class TrustBundleCreate extends Component<TrustBundleCreateProps, TrustBundleCre
             </div>
           </div>
         )}
-        <ToastContainer
-          className="carbon-toast"
-          containerId="notifications"
-          draggable={false}
-        />
       </div>
     );
   }
